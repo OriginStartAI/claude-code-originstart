@@ -1,5 +1,17 @@
 # Claude Code + OriginStartAI Gateway Starter
 
+<!-- originstart-community-credit:start -->
+## Join the community · Claim $5 in GPT API credit
+
+[<img src="assets/community-gpt-credit.png" alt="Join the OriginStart community and claim $5 in GPT API credit" width="320">](https://originstartai.com/community?utm_source=github&utm_medium=repo&utm_campaign=community_gpt_credit_20261205&utm_content=claude-code-originstart_readme)
+
+**[Join Discord or Telegram and claim your code](https://originstartai.com/community?utm_source=github&utm_medium=repo&utm_campaign=community_gpt_credit_20261205&utm_content=claude-code-originstart_readme)** · [How claiming works](docs/community-gpt-api-credit.md)
+
+Join one official community, request your personal code, then sign in to OriginStart and redeem it. One claim per OriginStart account across Discord and Telegram. The $5 API usage credit is valid for 30 days after redemption; it is not cash or a ChatGPT subscription.
+
+This companion repository links to the canonical claude-code-originstartai-starter. Keep the existing setup instructions as the technical reference.
+<!-- originstart-community-credit:end -->
+
 Use a custom OpenAI-compatible or Anthropic-compatible gateway with Claude Code in about 3 minutes.
 
 This repository is a public, sanitized starter. Replace every placeholder with values from your own dashboard before running it.
